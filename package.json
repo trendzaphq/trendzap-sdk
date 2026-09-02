@@ -1,7 +1,7 @@
 {
   "name": "@trendzap/sdk",
   "version": "0.1.0",
-  "description": "Official TypeScript SDK for TrendZap prediction markets on Arbitrum",
+  "description": "Official TypeScript SDK for TrendZap prediction markets on Avalanche (WORK IN PROGRESS \u2014 not published)",
   "author": "TrendZap Team",
   "license": "MIT",
   "type": "module",
@@ -26,10 +26,10 @@
     "trendzap",
     "sdk",
     "prediction-market",
-    "arbitrum",
     "ethereum",
     "web3",
-    "defi"
+    "defi",
+    "avalanche"
   ],
   "scripts": {
     "dev": "tsup src/index.ts --watch",
@@ -62,5 +62,6 @@
   },
   "engines": {
     "node": ">=18.0.0"
-  }
+  },
+  "private": true
 }
